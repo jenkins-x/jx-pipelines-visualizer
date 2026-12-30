@@ -308,8 +308,8 @@ github.com/huandu/xstrings v1.5.0 h1:2ag3IFq9ZDANvthTwTiqSSZLjDc+BedvHPAp5tJy2TI
 github.com/huandu/xstrings v1.5.0/go.mod h1:y5/lhBue+AyNmUVz9RLU9xbLR0o4KIIExikq4ovT0aE=
 github.com/inconshreveable/mousetrap v1.1.0 h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2s0bqwp9tc8=
 github.com/inconshreveable/mousetrap v1.1.0/go.mod h1:vpF70FUmC8bwa3OWnCshd2FqLfsEA9PFc4w1p2J65bw=
-github.com/jenkins-x-plugins/jx-pipeline v0.7.60 h1:k5AKnCG9HccMDbNf5wbVps4Mtw3lTe1NP/kq6dEtD1k=
-github.com/jenkins-x-plugins/jx-pipeline v0.7.60/go.mod h1:7k2Rc35F+cScebqaJ7U3ez0/C7C42Oqfho7FA/Jb/jA=
+github.com/jenkins-x-plugins/jx-pipeline v0.7.61 h1:SuoOFnejfQNPTPG7Km0WheWsJOBfU8bBuS+BaAwrN3U=
+github.com/jenkins-x-plugins/jx-pipeline v0.7.61/go.mod h1:MxWD+i9870R93BqTQFdjLxSel+AIHOGbD0syubQphjE=
 github.com/jenkins-x/go-scm v1.15.31 h1:UblFO4G+hr2sXAmX/l+utjD48LpNeeIKtqPb3OTqQ1Y=
 github.com/jenkins-x/go-scm v1.15.31/go.mod h1:ScSSAdqJ/Ou0OnpKI5tRRiQpaE/MiQ7qXQpIJHPWcgA=
 github.com/jenkins-x/jx-api/v4 v4.8.6 h1:UJ1HVU6jRiGfku7Sa4Qq46A9VgpOlJohGOnzP5URnzQ=
@@ -464,8 +464,8 @@ go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.69.0 h1:8tvICD4
 go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.69.0/go.mod h1:z9+yiacE0IHRqM4qFfkbt/JYlmYXgss8GY/jXoNuPJI=
 go.opentelemetry.io/otel v1.48.0 h1:+B+p9J2Mt8jNFzbQddQzBt5dcwIzjYZVeRE1pPaTI6Y=
 go.opentelemetry.io/otel v1.48.0/go.mod h1:eZOWPvdtyhR+5xJ4z53+JXD94Kb6ulSVbRYF5s3Ez9s=
-go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc v1.44.0 h1:SUplec5dp06reu1zaXmOXdvqH398taqrDXqUl99jxSc=
-go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc v1.44.0/go.mod h1:ho2g4N+ane+swq5I/VBkKWnRDY4kUINH3FuqyZqX/Ug=
+go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc v1.48.0 h1:CKd9RVqqmcLGld85lD3Din44N924BVhSqfChCRhT0N0=
+go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc v1.48.0/go.mod h1:qUGkqTDVgaij20bHNImxin2i6N2lGtaJmEtFKrOSRkM=
 go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp v1.48.0 h1:00w9xOQRiXJHmWbFf1Dzff0PrEln/xzKllXGQszKkkU=
 go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp v1.48.0/go.mod h1:6cidiC3kozfzjGSrqmP5e3+E98gukxseRiMD4+IZUWU=
 go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.48.0 h1:CuXLX0J8TrokZ6C1XmBYlJgQzVl2GTtMcY5jE23t/hg=
